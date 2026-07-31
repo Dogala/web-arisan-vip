@@ -1,0 +1,12 @@
+{
+  "name": "web-arisan-vip",
+  "version": "1.0.0",
+  "description": "Platform Arisan VIP Eksklusif",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}
