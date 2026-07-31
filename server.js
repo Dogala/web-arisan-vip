@@ -42,5 +42,13 @@ app.post('/api/payment/webhook', (req, res) => {
 
     res.status(200).send('OK');
 });
+const path = require('path');
+
+// Menyajikan file statis (index.html)
+app.use(express.static(__dirname));
+
+app.get('*', (req, res) => {
+    res.sendFile(path.join(__dirname, 'index.html'));
+});
 
 app.listen(3000, () => console.log('Server Arisan VIP berjalan di port 3000'));
